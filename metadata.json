@@ -1,0 +1,5 @@
+{
+  "name": "TxDOT Live Maturity Dashboard",
+  "description": "A dashboard pitch for TxDOT field decision support to determine when to open concrete to traffic based on temperature and maturity.",
+  "requestFramePermissions": []
+}
